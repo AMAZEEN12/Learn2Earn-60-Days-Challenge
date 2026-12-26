@@ -27,3 +27,4 @@ for learner in learners:
     total_study = learner_records(learner)
     print(f'{learner.get('name')} spent {total_study} minutes reading.')
    
+#The list has 3 dictionaries in it and I loop through them to get the total for each of them.
